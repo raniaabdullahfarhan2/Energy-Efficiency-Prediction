@@ -58,7 +58,7 @@ project/
 │   ├── 01_eda_preprocessing.ipynb       # data loading, EDA, cleaning, pipeline
 │   ├── 02_models.ipynb                  # baseline and core models
 │   └── 03_ensembles_evaluation.ipynb    # ensembles, tuning, final evaluation, PCA
-├── report/                              # final report (PDF) and figures
+├── report/                              
 └── contribution_log.md                  # date, task, who did it
 ```
 
