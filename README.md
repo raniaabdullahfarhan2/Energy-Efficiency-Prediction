@@ -1,6 +1,6 @@
 # Energy Efficiency Prediction: Estimating Building Heating Load
 
-Course project for **Introduction to Machine Learning**. Dataset **R5 (Energy Efficiency, UCI ID 242)**, regression task.
+Course project for **SW434-Introduction to Machine Learning**. Dataset **R5 (Energy Efficiency, UCI ID 242)**, regression task.
 
 ## Team
 
