@@ -68,9 +68,9 @@ Run them in order: `01`, `02`, then `03`.
 
 ### Option A: Google Colab
 
-1. Upload a notebook from `notebooks/` to [Google Colab](https://colab.research.google.com/).
+1. Upload the first notebook to [Google Colab](https://colab.research.google.com/).
 2. Select **Runtime → Run all**.
-3. Repeat for the next notebook.
+3. Repeat for the second and third notebook.
 
 ### Option B: Run locally
 
