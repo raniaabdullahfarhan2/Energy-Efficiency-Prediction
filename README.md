@@ -70,7 +70,7 @@ Run them in order: `01`, `02`, then `03`.
 
 1. Upload the first notebook to [Google Colab](https://colab.research.google.com/).
 2. Select **Runtime → Run all**.
-3. Repeat for the second and third notebook.
+3. Repeat for the second and third notebooks.
 
 ### Option B: Run locally
 
