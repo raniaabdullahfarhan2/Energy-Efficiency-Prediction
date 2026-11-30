@@ -62,9 +62,9 @@ project/
 └── contribution_log.md                  # date, task, who did it
 ```
 
-## Installation and Usage
+## Installation and Run
 
-The notebooks need an internet connection to download the data. Run them in order: `01`, `02`, then `03`.
+Run them in order: `01`, `02`, then `03`.
 
 ### Option A: Google Colab
 
