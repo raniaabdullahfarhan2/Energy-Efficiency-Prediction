@@ -15,7 +15,7 @@ Course project for **SW434-Introduction to Machine Learning**. Dataset **R5 (Ene
 
 ## Overview
 
-We predict the **Heating Load** (`Y1`) of a building from eight design parameters. A model like this can help architects and engineers compare design alternatives early, without running a full energy simulation for each one.
+We predict the **Heating Load** of a building from eight design parameters. A model like this can help architects and engineers compare design alternatives early, without running a full energy simulation for each one.
 
 | Item | Details |
 |---|---|
