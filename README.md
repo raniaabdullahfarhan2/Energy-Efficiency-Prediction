@@ -48,8 +48,6 @@ We predict the **Heating Load** of a building from eight design parameters. A mo
 | Y1 | `Heating_Load` | **Main target** | 586 |
 | Y2 | `Cooling_Load` | Additional analysis only | 636 |
 
-The data is downloaded automatically with `ucimlrepo`. If that fails, the notebook downloads the ZIP file directly from UCI. No manual download is needed.
-
 ## Repository Structure
 
 ```
