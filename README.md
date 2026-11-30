@@ -25,7 +25,7 @@ We predict the **Heating Load** of a building from eight design parameters. A mo
 | Other metrics | MAE, MSE, R² |
 | Final model | Tuned Gradient Boosting Regressor |
 | Test performance | **RMSE = 0.394, MAE = 0.271, R² = 0.9985** |
-| Main limitation | Much weaker on unseen building shapes (grouped CV RMSE = 4.136) |
+| Main limitation | Much weaker on unseen building shapes (RMSE = 4.136) |
 
 ## Dataset
 
