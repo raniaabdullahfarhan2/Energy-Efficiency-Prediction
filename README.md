@@ -11,7 +11,7 @@ Course project for **SW434-Introduction to Machine Learning**. Dataset **R5 (Ene
 | Shatha | Modelling lead | `02_models`, `03_ensembles_evaluation`; report: Models and experiments |
 | Layan | Evaluation and reporting lead | Final evaluation review; report: Results, Limitations and ethics |
 
-The presentation is a shared task of all four members.
+ Presentation is a shared for all four members.
 
 ## Overview
 
