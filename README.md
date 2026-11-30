@@ -62,29 +62,13 @@ project/
 └── contribution_log.md                  # date, task, who did it
 ```
 
-## Installation and Run
+## Installation and Run in Google Colab
 
 Run them in order: `01`, `02`, then `03`.
 
-### Option A: Google Colab
-
 1. Upload the first notebook to [Google Colab](https://colab.research.google.com/).
 2. Select **Runtime → Run all**.
-3. Repeat for the second and third notebooks.
-
-### Option B: Run locally
-
-Python 3.13 was used for the saved results.
-
-```bash
-# from the project folder
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-jupyter notebook notebooks/
-```
-
-Then open each notebook and select **Run All**.
+3. Repeat for the next notebook.
 
 ## Methodology
 
