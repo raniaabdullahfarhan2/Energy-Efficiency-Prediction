@@ -98,11 +98,11 @@ After encoding, the 8 original features become 16 model inputs.
 
 | Model | Why it suits this data | Main weakness |
 |---|---|---|
-| Dummy (mean) | Reference point for all other models | Ignores all inputs |
+| Dummy | Reference point for all other models | Ignores all inputs |
 | Linear Regression | Simple and interpretable | Cannot capture non-linear effects unaided |
 | Decision Tree | Captures non-linear effects and interactions | Can memorize the training data |
 | KNN (k = 5) | Similar designs tend to have similar loads | Sensitive to scaling |
-| SVR (RBF) | Models smooth non-linear relations on small data | Sensitive to `C`, `gamma` and `epsilon`; hard to interpret |
+| SVR | Models smooth non-linear relations on small data | Sensitive to `C`, `gamma` and `epsilon`; hard to interpret |
 | Random Forest | Averaging many trees reduces variance | Less interpretable than a single tree |
 | Gradient Boosting | Corrects errors sequentially; strong on tabular data | Sensitive to hyperparameters |
 
