@@ -123,10 +123,10 @@ Mean ± standard deviation over 5 folds, training data only.
 | **Gradient Boosting** | 0.345 ± 0.012 | **0.494 ± 0.040** | 0.9975 ± 0.0004 | 0.9983 |
 | Random Forest | 0.351 ± 0.017 | 0.539 ± 0.036 | 0.9971 ± 0.0005 | 0.9996 |
 | Decision Tree | 0.393 ± 0.039 | 0.647 ± 0.111 | 0.9956 ± 0.0019 | 1.0000 |
-| SVR (RBF) | 1.565 ± 0.118 | 2.350 ± 0.234 | 0.9438 ± 0.0136 | 0.9610 |
+| SVR | 1.565 ± 0.118 | 2.350 ± 0.234 | 0.9438 ± 0.0136 | 0.9610 |
 | KNN | 1.699 ± 0.130 | 2.486 ± 0.164 | 0.9377 ± 0.0098 | 0.9515 |
 | Linear Regression | 2.031 ± 0.087 | 2.828 ± 0.124 | 0.9196 ± 0.0096 | 0.9245 |
-| Dummy (mean) | 9.119 ± 0.274 | 10.060 ± 0.236 | -0.0106 ± 0.0137 | 0.0000 |
+| Dummy | 9.119 ± 0.274 | 10.060 ± 0.236 | -0.0106 ± 0.0137 | 0.0000 |
 
 The three tree-based models are clearly ahead, which points to non-linear effects and feature interactions. Gradient Boosting reduces RMSE by 95.1% against the baseline and by 82.5% against Linear Regression.
 
