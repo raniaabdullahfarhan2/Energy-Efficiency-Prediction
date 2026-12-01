@@ -7,11 +7,11 @@ Course project for **SW434-Introduction to Machine Learning**. Dataset **R5 (Ene
 | Name | Lead role | Responsibilities |
 |---|---|---|
 | Raghad | Project coordinator | README, requirements, contribution log; report: Abstract, Introduction, References |
-| Rania | Data lead and repository | Repository; `01_eda_preprocessing`; report: Data, Preprocessing. Also contributed to all of the code |
-| Shatha | Modelling lead | `02_models`, `03_ensembles_evaluation`; report: Models and experiments |
+| Rania | Data lead and repository | Repository; data loading, EDA and preprocessing in the notebook; report: Data, Preprocessing. Also contributed to all of the code |
+| Shatha | Modelling lead | Models, ensembles and final evaluation in the notebook; report: Models and experiments |
 | Layan | Evaluation and reporting lead | Final evaluation review; report: Results, Limitations and ethics |
 
- Presentation is a shared for all four members.
+The presentation is a shared task of all four members.
 
 ## Overview
 
@@ -54,21 +54,15 @@ We predict the **Heating Load** of a building from eight design parameters. A mo
 project/
 ├── README.md
 ├── requirements.txt
-├── notebooks/
-│   ├── 01_eda_preprocessing.ipynb       # data loading, EDA, cleaning, pipeline
-│   ├── 02_models.ipynb                  # baseline and core models
-│   └── 03_ensembles_evaluation.ipynb    # ensembles, tuning, final evaluation, PCA
-├── report/                              
-└── contribution_log.md                  # date, task, who did it
+├── SWE434_Project_Energy_Efficiency_Prediction.ipynb   # data loading, EDA, preprocessing, models, tuning, final evaluation, PCA
+├── report/
+└── contribution_log.md                                 # date, task, who did it
 ```
 
 ## Installation and Run in Google Colab
 
-Run them in order: `01`, `02`, then `03`.
-
-1. Upload the first notebook to [Google Colab](https://colab.research.google.com/).
+1. Upload `SWE434_Project_Energy_Efficiency_Prediction.ipynb` to [Google Colab](https://colab.research.google.com/).
 2. Select **Runtime → Run all**.
-3. Repeat for the next notebook.
 
 ## Methodology
 
@@ -196,7 +190,7 @@ PCA made all three models worse, so the final model does not use it. In this com
 ## Reproducing the Results
 
 1. Install the versions in `requirements.txt`.
-2. For each notebook, in order, restart the kernel and run all cells.
+2. Restart the kernel and run all cells in `SWE434_Project_Energy_Efficiency_Prediction.ipynb`.
 3. The seed is fixed at `RANDOM_STATE = 42` for the split, the CV folds and the stochastic models.
 
 | Library | Version used |
