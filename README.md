@@ -55,7 +55,7 @@ project/
 ├── README.md
 ├── requirements.txt
 ├── SWE434_Project_Energy_Efficiency_Prediction.ipynb   # data loading, EDA, preprocessing, models, tuning, final evaluation, PCA
-├── report/
+├── report.pdf
 └── contribution_log.md                                 # date, task, who did it
 ```
 
